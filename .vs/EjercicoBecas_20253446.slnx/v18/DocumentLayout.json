@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Entrega_Becas_20253446\\EjercicoBecas_20253446\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84D63DB6-3DA7-4EF2-82FD-E8448E49FA14}|EjercicoBecas_20253446\\EjercicoBecas_20253446.csproj|e:\\entrega_becas_20253446\\ejercicobecas_20253446\\ejercicobecas_20253446\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D63DB6-3DA7-4EF2-82FD-E8448E49FA14}|EjercicoBecas_20253446\\EjercicoBecas_20253446.csproj|solutionrelative:ejercicobecas_20253446\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D63DB6-3DA7-4EF2-82FD-E8448E49FA14}|EjercicoBecas_20253446\\EjercicoBecas_20253446.csproj|e:\\entrega_becas_20253446\\ejercicobecas_20253446\\ejercicobecas_20253446\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{84D63DB6-3DA7-4EF2-82FD-E8448E49FA14}|EjercicoBecas_20253446\\EjercicoBecas_20253446.csproj|solutionrelative:ejercicobecas_20253446\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D63DB6-3DA7-4EF2-82FD-E8448E49FA14}|EjercicoBecas_20253446\\EjercicoBecas_20253446.csproj|e:\\entrega_becas_20253446\\ejercicobecas_20253446\\ejercicobecas_20253446\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D63DB6-3DA7-4EF2-82FD-E8448E49FA14}|EjercicoBecas_20253446\\EjercicoBecas_20253446.csproj|solutionrelative:ejercicobecas_20253446\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D63DB6-3DA7-4EF2-82FD-E8448E49FA14}|EjercicoBecas_20253446\\EjercicoBecas_20253446.csproj|e:\\entrega_becas_20253446\\ejercicobecas_20253446\\ejercicobecas_20253446\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D63DB6-3DA7-4EF2-82FD-E8448E49FA14}|EjercicoBecas_20253446\\EjercicoBecas_20253446.csproj|solutionrelative:ejercicobecas_20253446\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84D63DB6-3DA7-4EF2-82FD-E8448E49FA14}|EjercicoBecas_20253446\\EjercicoBecas_20253446.csproj|e:\\entrega_becas_20253446\\ejercicobecas_20253446\\ejercicobecas_20253446\\tipobeca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84D63DB6-3DA7-4EF2-82FD-E8448E49FA14}|EjercicoBecas_20253446\\EjercicoBecas_20253446.csproj|solutionrelative:ejercicobecas_20253446\\tipobeca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\Entrega_Becas_20253446\\EjercicoBecas_20253446\\EjercicoBecas_20253446\\Form1.cs",
+              "RelativeDocumentMoniker": "EjercicoBecas_20253446\\Form1.cs",
+              "ToolTip": "E:\\Entrega_Becas_20253446\\EjercicoBecas_20253446\\EjercicoBecas_20253446\\Form1.cs",
+              "RelativeToolTip": "EjercicoBecas_20253446\\Form1.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T03:30:39.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "E:\\Entrega_Becas_20253446\\EjercicoBecas_20253446\\EjercicoBecas_20253446\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "EjercicoBecas_20253446\\Form1.Designer.cs",
+              "ToolTip": "E:\\Entrega_Becas_20253446\\EjercicoBecas_20253446\\EjercicoBecas_20253446\\Form1.Designer.cs",
+              "RelativeToolTip": "EjercicoBecas_20253446\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T03:30:24.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TipoBeca.cs",
+              "DocumentMoniker": "E:\\Entrega_Becas_20253446\\EjercicoBecas_20253446\\EjercicoBecas_20253446\\TipoBeca.cs",
+              "RelativeDocumentMoniker": "EjercicoBecas_20253446\\TipoBeca.cs",
+              "ToolTip": "E:\\Entrega_Becas_20253446\\EjercicoBecas_20253446\\EjercicoBecas_20253446\\TipoBeca.cs",
+              "RelativeToolTip": "EjercicoBecas_20253446\\TipoBeca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T03:30:19.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Entrega_Becas_20253446\\EjercicoBecas_20253446\\EjercicoBecas_20253446\\Program.cs",
+              "RelativeDocumentMoniker": "EjercicoBecas_20253446\\Program.cs",
+              "ToolTip": "E:\\Entrega_Becas_20253446\\EjercicoBecas_20253446\\EjercicoBecas_20253446\\Program.cs",
+              "RelativeToolTip": "EjercicoBecas_20253446\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T03:30:17.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\Entrega_Becas_20253446\\EjercicoBecas_20253446\\EjercicoBecas_20253446\\Form1.cs",
+              "RelativeDocumentMoniker": "EjercicoBecas_20253446\\Form1.cs",
+              "ToolTip": "E:\\Entrega_Becas_20253446\\EjercicoBecas_20253446\\EjercicoBecas_20253446\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "EjercicoBecas_20253446\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-16T03:30:11.338Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 355,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
